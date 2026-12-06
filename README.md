@@ -8,4 +8,3 @@
 
 <details>
 <summary>ㅤ♡</summary><br>
-[Andre](https://github.com/andreslopper)
