@@ -1,3 +1,5 @@
 <div align="center">
 
 [![Hits](https://hits.sh/github.com/pupphen.svg?style=for-the-badge&label=%F0%9F%A6%B4&extraCount=5201310&color=a882b7&labelColor=d3cfcf)](https://hits.sh/github.com/pupphen/)
+
+<img width="450" height="500" alt="image (2)" src="https://github.com/user-attachments/assets/04f9ead6-f4bd-4e18-8e88-b5d0394e33c6" />
