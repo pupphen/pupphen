@@ -4,6 +4,5 @@
 
 
 
-<img width="1470" height="1240" alt="Untitled330_20261207200335" src="https://github.com/user-attachments/assets/ef98c1e4-b345-44df-9832-72174221182f" />
 
 
